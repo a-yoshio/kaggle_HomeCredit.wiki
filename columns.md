@@ -28,11 +28,11 @@
 ## installment_payments
 | name | type | contents | other |
 ----|----|----|----|
-|SK_ID_PREV||||
-|SK_ID_CURR||||
-|NUM_INSTALMENT_VERSION||||
-|NUM_INSTALMENT_NUMBER||||
-|DAYS_INSTALMENT||||
+|SK_ID_PREV| int |||
+|SK_ID_CURR| int |||
+|NUM_INSTALMENT_VERSION| 連続値 | 分割払いVersion ||
+|NUM_INSTALMENT_NUMBER| 連続値 | 分割払いナンバー ||
+|DAYS_INSTALMENT|  |||
 |DAYS_ENTRY_PAYMENT||||
 |AMT_INSTALMENT||||
 |AMT_PAYMENT||||

@@ -19,7 +19,7 @@
 | Completed | 完済 |
 | Signed | 署名済み |
 | Demand | 督促 |
-| Returned to the store | 店に戻る？ |
+| Returned to the store | 完済後再契約？ |
 | Approved | 承認済み |
 | Amortized debt | 償却債務 |
 | Canceled | 取り消し |

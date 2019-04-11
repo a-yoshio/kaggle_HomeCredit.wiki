@@ -14,7 +14,7 @@
 | SK_DPD_DEF | 0or1 | ? | |
 
 |NAME_CONTRACT_STATUS※|
-----|
+----|----|
 | Active | 継続中 |
 | Completed | 完済 |
 | Signed | 署名済み |

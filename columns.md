@@ -13,8 +13,8 @@
 | SK_DPD | 0or1 | ? | |
 | SK_DPD_DEF | 0or1 | ? | |
 
-|NAME_CONTRACT_STATUS※|
-----|----|
+|NAME_CONTRACT_STATUS※| contents |
+|----|----|
 | Active | 継続中 |
 | Completed | 完済 |
 | Signed | 署名済み |

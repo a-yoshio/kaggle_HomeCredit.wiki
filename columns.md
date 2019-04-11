@@ -19,7 +19,7 @@
 | Completed | 完済 |
 | Signed | 署名済み |
 | Demand | 督促 |
-| Returned to the store | 完済後再契約？ |
+| Returned to the store |  |
 | Approved | 承認済み |
 | Amortized debt | 償却債務 |
 | Canceled | 取り消し |
@@ -30,9 +30,11 @@
 ----|----|----|----|
 |SK_ID_PREV| int |||
 |SK_ID_CURR| int |||
-|NUM_INSTALMENT_VERSION| 連続値 | 分割払いVersion ||
-|NUM_INSTALMENT_NUMBER| 連続値 | 分割払いナンバー ||
-|DAYS_INSTALMENT|  |||
-|DAYS_ENTRY_PAYMENT||||
-|AMT_INSTALMENT||||
-|AMT_PAYMENT||||
+|NUM_INSTALMENT_VERSION| int | 分割払いVersion | マイナス値|
+|NUM_INSTALMENT_NUMBER| int | 分割払いナンバー | マイナス値 |
+|DAYS_INSTALMENT| int | 分割払い日 |　日にちじゃない？　|
+|DAYS_ENTRY_PAYMENT| int | 日々の入金 | 何これ?　欠損値あり |
+|AMT_INSTALMENT| int | 自動分割払い ||
+|AMT_PAYMENT| int | 自動支払い | 欠損値あり |
+
+## 

@@ -25,7 +25,7 @@
 | Canceled | 取り消し |
 | XNA | ? |
 
-## nstallment_payments
+## installment_payments
 | name | type | contents | other |
 ----|----|----|----|
 |SK_ID_PREV||||

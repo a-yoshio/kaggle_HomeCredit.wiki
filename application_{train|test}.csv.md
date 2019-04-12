@@ -1,3 +1,5 @@
+| name | type | contents | other |
+|----|----|----|----|
 |SK_ID_CURR|私たちのサンプル中のローンのID||||
 |TARGET|ターゲット変数||||
 |NAME_CONTRACT_TYPE|識別ローンは、現金または回転であれば||||

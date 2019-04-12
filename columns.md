@@ -37,4 +37,48 @@
 |AMT_INSTALMENT| int | 自動分割払い ||
 |AMT_PAYMENT| int | 自動支払い | 欠損値あり |
 
-## 
+## bureau.csv
+| name | type | contents | other |
+----|----|----|----|
+|SK_ID_CURR||||
+|SK_BUREAU_ID||||
+|CREDIT_ACTIVE| Closed/Active/Sold/Bad debt | クレジット決済状況 ||
+|CREDIT_CURRENCY| currency 1/currency 2/currency 3/currency 4  | クレジット通過 ||
+|DAYS_CREDIT| int | クレジット申請通過日 | マイナス値 |
+|CREDIT_DAY_OVERDUE| int | クレジット返済超過日||
+|DAYS_CREDIT_ENDDATE| int |　ホームクレジット申請時からクレジット終了日までの期間　| 欠損値あり |
+|DAYS_ENDDATE_FACT| int | CBクレジット（クローズドのみ）終了時からホームクレジット申請時までの日数 |　欠損値あり |
+|AMT_CREDIT_MAX_OVERDUE| int | AMTクレジット最大残高 | 欠損値 |
+|CNT_CREDIT_PROLONG| float | CNTクレジットの延期期間 ||
+|AMT_CREDIT_SUM| | 現在のクレジット金額 ||
+|AMT_CREDIT_SUM_DEBT| | 現在のクレジットローン金額 ||
+|AMT_CREDIT_SUM_LIMIT|| 現在のクレジットローンの限度||
+|AMT_CREDIT_SUM_OVERDUE|| 現在のクレジットローン期日超過額 ||
+|CREDIT_TYPE|　some※　| クレジットタイプ |　 |
+|DAYS_CREDIT_UPDATE| | クレジットビューロ更新日 ||
+|AMT_ANNUITY|| クレジットビューロの年金||
+
+| CREDIT_TYPE※ | contents |
+----|----|
+｜ Consumer credit                             ||
+｜ Credit card                                 ||
+｜ Car loan                                    ||
+｜ Mortgage                                    ||
+｜ Microloan                                   ||
+｜ Loan for business development               ||
+｜ Another type of loan                        ||
+｜ Unknown type of loan                        ||
+｜ Loan for working capital replenishment      ||
+｜ Cash loan (non-earmarked)                   ||
+｜ Real estate loan                            ||
+｜ Loan for the purchase of equipment          ||
+｜ Loan for purchase of shares (margin lending)||
+｜ Mobile operator loan                        ||
+｜ Interbank credit                            ||
+
+## bureau_balance.csv
+| name | type | contents | other |
+----|----|----|----|
+|SK_BUREAU_ID||||
+|MONTHS_BALANCE||||	
+|STATUS||||

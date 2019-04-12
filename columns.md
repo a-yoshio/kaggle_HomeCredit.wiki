@@ -161,16 +161,16 @@
 |NAME_PRODUCT_TYPE|some*|前回の製品タイプ||
 |CHANNEL_TYPE|some*|前回契約に至った店舗||
 |SELLERPLACE_AREA|some*|販売した店舗の地域||
-|NAME_SELLER_INDUSTRY||||
-|CNT_PAYMENT||||
-|NAME_YIELD_GROUP||||
-|PRODUCT_COMBINATION||||
-|DAYS_FIRST_DRAWING||||
-|DAYS_FIRST_DUE||||
-|DAYS_LAST_DUE_1ST_VERSION||||
-|DAYS_LAST_DUE||||
-|DAYS_TERMINATION||||
-|NFLAG_INSURED_ON_APPROVAL||||
+|NAME_SELLER_INDUSTRY||販売元の業界||
+|CNT_PAYMENT||前回の申し込みで申請したクレジット方法||
+|NAME_YIELD_GROUP||前回の申し込みで高い金利順（高中小）に設定したグループ||
+|PRODUCT_COMBINATION||前回の申し込みの組み合わせグループ||
+|DAYS_FIRST_DRAWING||前回の申し込みの最初の支払いと、現在の申し込み日との相対||
+|DAYS_FIRST_DUE||前回の申し込み日と、現在の出願日との相対||
+|DAYS_LAST_DUE_1ST_VERSION||前回の申し込みの最初の期日と、現在の申請の提出日までの相対||
+|DAYS_LAST_DUE||前回の申し込みの最終期日と、現在の申請の出願日の相対||
+|DAYS_TERMINATION||前回の申し込みの終了予定日と、現在の申し込み出願日との相対||
+|NFLAG_INSURED_ON_APPROVAL||前回の申し込みの間に保険を要求したか||
 
 | NAME_CONTRACT_TYPE* | contents |
 ----|----|

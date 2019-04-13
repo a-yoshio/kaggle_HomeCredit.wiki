@@ -5,7 +5,7 @@
 |NAME_CONTRACT_TYPE||識別ローンは、現金または回転であれば||
 |CODE_GENDER||クライアントの性別||
 |FLAG_OWN_CAR||フラグクライアントが車を所有している場合||
-|FLAG_OWN_REALTY||旗クライアントは、家やフラットを所有している場合||
+|FLAG_OWN_REALTY||フラグクライアントは、家やフラットを所有している場合||
 |CNT_CHILDREN||子供の人数クライアントが持っています||
 |AMT_INCOME_TOTAL||クライアントの収入||
 |AMT_CREDIT||ローンの与信額||

@@ -7,8 +7,8 @@
 | SK_ID_PREV |  int |　サンプル（他のテーブル？）内のローンに関連するホームクレジットの前回のクレジットのID　||
 |SK_ID_CURR| int | サンプルローンID ||
 | MONTHS_BALANCE | int | 月次残高 | |
-| CNT_INSTALMENT | 連続値 | 分割払い数 | 欠損値あり（Signed user等 要確認)→０埋め|
-| CNT_INSTALMENT_FUTURE | 連続値 | 分割払いの残りの数 | 欠損値あり（Signed user等 要確認)→０埋め |
+| CNT_INSTALMENT | 連続値 | 前回のクレジットの期間 | 欠損値あり（Signed user等 要確認)→０埋め|
+| CNT_INSTALMENT_FUTURE | 連続値 | 前回のクレジット分割払いの残り | 欠損値あり（Signed user等 要確認)→０埋め |
 | NAME_CONTRACT_STATUS | some※ | 契約状態 | |
 | SK_DPD | 0or1 | ? | |
 | SK_DPD_DEF | 0or1 | ? | |

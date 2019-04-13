@@ -6,7 +6,7 @@
 |CODE_GENDER||クライアントの性別||
 |FLAG_OWN_CAR||フラグクライアントが車を所有している場合||
 |FLAG_OWN_REALTY||フラグクライアントは、家やフラットを所有している場合||
-|CNT_CHILDREN||子供の人数クライアントが持っています||
+|CNT_CHILDREN||クライアントの子どもの人数||
 |AMT_INCOME_TOTAL||クライアントの収入||
 |AMT_CREDIT||ローンの与信額||
 |AMT_ANNUITY||ローン年金||

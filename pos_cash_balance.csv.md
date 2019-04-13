@@ -9,7 +9,7 @@
 | MONTHS_BALANCE | int | 月次残高 | |
 | CNT_INSTALMENT | 連続値 | 分割払い数 | 欠損値あり（Signed user等 要確認)→０埋め|
 | CNT_INSTALMENT_FUTURE | 連続値 | 分割払いの残りの数 | 欠損値あり（Signed user等 要確認)→０埋め |
-| NAME_CONTRACT_STATUS | some※ | 契約者の支払い状態 | |
+| NAME_CONTRACT_STATUS | some※ | 契約状態 | |
 | SK_DPD | 0or1 | ? | |
 | SK_DPD_DEF | 0or1 | ? | |
 
